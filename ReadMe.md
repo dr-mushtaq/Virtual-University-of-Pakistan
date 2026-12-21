@@ -136,7 +136,7 @@ Join us in creating, sharing, and implementing NLP solutions. Your contributions
  |---|---|---|
  |[**✅1-I Built 10 NotebookLM Tutors From MIT (Beat 99% of Students)**](https://www.learnwithmeai.com/p/notebooklm-tutors-mit?utm_source=share&utm_medium=android&r=f2squ&triedRedirect=true)|Statistics, calculus, finance and 7 more MIT courses, turned into NotebookLM tutors that quiz you and grade every answer.|---|
 |[**✅1-Teaching Tips**](https://github.com/dr-mushtaq/Virtual-University-of-Pakistan/blob/main/Teaching%20Tips%20Diagram.md)|Statistics, calculus, finance and 7 more MIT courses, turned into NotebookLM tutors that quiz you and grade every answer.|---|
- 
+|[**✅I Turned 10 NotebookLMs Into Claude Agents: MIT, Karpathy and the FBI (Steal All 10 Links)**](https://www.learnwithmeai.com/p/notebooklm-claude-agents)|Statistics, calculus, finance and 7 more MIT courses, turned into NotebookLM tutors that quiz you and grade every answer.|---|
 
  </details>
 
